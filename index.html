@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KCET Choice Submission</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #007bff;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #888;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>KCET Choice Submission Form</h1>
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <label for="name">Student Name:</label>
+      <input type="text" id="name" name="Student Name" required />
+
+      <label for="cet">CET Number:</label>
+      <input type="text" id="cet" name="CET Number" required />
+
+      <label for="choice">Selected Choice:</label>
+      <select id="choice" name="Choice" required>
+        <option value="">-- Select Choice --</option>
+        <option value="Choice 1">Choice 1 – Accept & Report</option>
+        <option value="Choice 2">Choice 2 – Accept & Wait for Better</option>
+        <option value="Choice 3">Choice 3 – Reject & Wait for Better</option>
+        <option value="Choice 4">Choice 4 – Reject & Exit</option>
+      </select>
+
+      <label for="remarks">Remarks (optional):</label>
+      <textarea id="remarks" name="Remarks" rows="3"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <div class="footer">© 2025 KCET Counselling Tracker</div>
+  </div>
+
+</body>
+</html>
